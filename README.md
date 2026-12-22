@@ -27,7 +27,8 @@ Unofficial Halcyon builds for the Samsung Galaxy M23 5G (SM-M236B, m23xq).
 
 - **ROM zip:** [SourceForge](https://sourceforge.net/projects/halcyon-m23xq/files/17/). The zip is larger than GitHub's 2 GiB limit.
 - **Images and source manifest:** [GitHub Releases](https://github.com/luizpaulo2005/halcyon-m23xq/releases)
-- **Mirror and build info:** [rom.hub](https://romhub.luizp.com.br)
+- **Mirror and build info:** [rom.hub](https://romhub.luizp.com.br/projects/halcyon-m23xq)
+- **Support and discussion:** [XDA thread](https://xdaforums.com/t/rom-17-unofficial-halcyon-17-for-samsung-galaxy-m23-5g-m23xq.4814080/)
 
 | File | Use |
 |---|---|
